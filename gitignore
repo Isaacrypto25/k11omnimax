@@ -1,0 +1,16 @@
+# ─── SEGURANÇA — nunca subir ──────────────────────────────────
+k11-config.js          # contém API key real
+*.env
+
+# ─── DADOS OPERACIONAIS — informação sensível da loja ─────────
+estoque*.json
+fornecedor*.json
+movimento*.json
+agendamento*.json
+data/
+uploads/
+
+# ─── SISTEMA ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+node_modules/
